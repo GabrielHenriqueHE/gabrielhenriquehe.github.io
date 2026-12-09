@@ -1,0 +1,141 @@
+{
+  "meta": {
+    "titulo": "Gabriel Henrique · Desenvolvedor de Software",
+    "descricao": "Desenvolvedor de software na GF Innovation, em Itajubá-MG. Projetos públicos de APIs back-end com Java, Spring, PostgreSQL e Docker."
+  },
+
+  "marca": {
+    "simbolo": ">_",
+    "nome": "Gabriel Henrique"
+  },
+
+  "navegacao": {
+    "links": [
+      { "texto": "Sobre", "href": "#sobre" },
+      { "texto": "Stacks", "href": "#stacks" },
+      { "texto": "Projetos", "href": "#projetos" },
+      {
+        "texto": "LinkedIn",
+        "href": "https://www.linkedin.com/in/gabriel-henrique-evaristo"
+      }
+    ],
+    "botao": { "texto": "Contato", "href": "#contato", "icone": "↗" }
+  },
+
+  "apresentacao": {
+    "especialidade": "DESENVOLVEDOR DE SOFTWARE · GF INNOVATION",
+    "titulo": "Construindo soluções",
+    "tituloDestaque": "com código.",
+    "descricao": "Sou desenvolvedor de software na GF Innovation, em Itajubá-MG. Entre meus projetos públicos estão APIs back-end em Java, com Spring, PostgreSQL e Docker.",
+    "acoes": [
+      {
+        "texto": "Ver projetos",
+        "href": "#projetos",
+        "icone": "↓",
+        "estilo": "primario"
+      },
+      {
+        "texto": "Entrar em contato",
+        "href": "#contato",
+        "icone": "↗",
+        "estilo": "secundario"
+      }
+    ],
+    "figura": {
+      "legenda": "FIG. 01  /  NÚCLEO DE SISTEMA",
+      "imagem": "/assets/nucleo-violeta.jpg",
+      "status": {
+        "requisicao": "GET /health",
+        "resposta": "200 OK",
+        "mensagem": "Sistema operacional"
+      }
+    }
+  },
+
+  "stacks": {
+    "indice": "01 / STACKS",
+    "titulo": "Ferramentas de trabalho",
+    "complemento": "Da primeira rota ao deploy.",
+    "cards": [
+      {
+        "simbolo": "< >",
+        "titulo": "Linguagens",
+        "tecnologias": ["Java", "Python", "TypeScript"]
+      },
+      {
+        "simbolo": "{ }",
+        "titulo": "Frameworks",
+        "tecnologias": [
+          "Django",
+          "FastAPI",
+          "Fastify",
+          "Node.js",
+          "Spring Boot"
+        ]
+      },
+      {
+        "simbolo": "[ ]",
+        "titulo": "Dados",
+        "tecnologias": ["MongoDB", "MySQL", "PostgreSQL", "Redis"]
+      },
+      {
+        "simbolo": ">_",
+        "titulo": "Infraestrutura",
+        "tecnologias": ["Docker", "GitHub Actions"]
+      }
+    ]
+  },
+
+  "projetos": {
+    "indice": "02 / PROJETOS",
+    "titulo": "APIs e soluções back-end",
+    "complemento": "Projetos públicos em Java, Spring, PostgreSQL e Docker.",
+    "cards": [
+      {
+        "titulo": "Investment API",
+        "descricao": "API para cadastrar, consultar, atualizar e remover investimentos, com validação dos dados e documentação Swagger.",
+        "tecnologias": ["Java 21", "Spring", "PostgreSQL", "Docker", "Swagger"],
+        "link": "https://github.com/GabrielHenriqueHE/investments-api",
+        "tema": "violeta",
+        "ilustracao": {
+          "rotulo": "INVESTIMENTOS",
+          "tipo": "rotas",
+          "itens": [
+            { "metodo": "POST", "caminho": "/investimentos", "status": "201" },
+            { "metodo": "GET", "caminho": "/investimentos", "status": "200" }
+          ]
+        }
+      },
+      {
+        "titulo": "API de Transações — Itaú",
+        "descricao": "Desafio técnico com API REST para registrar transações e calcular estatísticas dos valores em um intervalo de tempo.",
+        "tecnologias": ["Java", "Maven", "Docker", "API REST"],
+        "link": "https://github.com/GabrielHenriqueHE/itau-transacao-api",
+        "tema": "azul",
+        "ilustracao": {
+          "rotulo": "TRANSAÇÕES",
+          "tipo": "rotas",
+          "itens": [
+            { "metodo": "POST", "caminho": "/transacao", "status": "201" },
+            { "metodo": "GET", "caminho": "/estatistica", "status": "200" }
+          ]
+        }
+      }
+    ]
+  },
+
+  "contato": {
+    "indice": "03 / CONTATO",
+    "titulo": "Vamos conversar?",
+    "descricao": "Aberto a oportunidades e colaborações em back-end.",
+    "botao": {
+      "texto": "Entrar em contato",
+      "href": "mailto:gabriel.evaristo.2004@gmail.com",
+      "icone": "↗"
+    }
+  },
+
+  "rodape": {
+    "assinatura": "PORTFÓLIO DE GABRIEL HENRIQUE · ITAJUBÁ - MG"
+  }
+}
